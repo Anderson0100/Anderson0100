@@ -9,6 +9,8 @@ Meu foco é construir aplicações seguras, APIs, automações e soluções em n
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Perfil-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anderson-junior-712b33344/)
 [![E-mail](https://img.shields.io/badge/E--mail-Contato-424242?style=flat-square&logo=gmail&logoColor=white)](mailto:juniorbarro15@gmail.com)
 
+**[Portfólio pessoal](https://anderson-junior-portfolio.juniorbarro15.chatgpt.site)**
+
 ## Projetos em destaque
 
 | Projeto | O que demonstra | Tecnologias |
